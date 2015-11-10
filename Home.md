@@ -1,7 +1,6 @@
 Welcome to the easyCommittee wiki!
 
 ![](http://up415.siz.co.il/img2/zgijhwmozdzw.jpg)
-
 ##About the product: 
 
 easyCommittee is an application to help manage , organize and maintain the house committee easy as possible.
